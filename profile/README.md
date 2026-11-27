@@ -12,6 +12,10 @@ Supports du cours d’**automatique de première année** du département **Scie
 
 Cours de calcul différentiel et d’équations différentielles ordinaires pour les étudiants de la formation **ModIA**, commune à l’[INP-ENSEEIHT](https://www.enseeiht.fr/) et à l’[INSA Toulouse](https://www.insa-toulouse.fr/). Le dépôt contient le polycopié, des notebooks de travaux pratiques en Julia ainsi que d’anciens sujets d’examen.
 
+### [Contrôle optimal](https://github.com/ocourses/controle-optimal)
+
+Supports du cours de **contrôle optimal** du département **Sciences du numérique** de l’[ENSEEIHT](https://www.enseeiht.fr/) : systèmes dynamiques contrôlés, principe du maximum de Pontryagin et méthodes numériques (tir indirect, méthodes directes), avec des travaux pratiques en Julia. Les supports sont ajoutés progressivement.
+
 ### [Julia à Toulouse School of Economics](https://github.com/ocourses/julia-tse)
 
 Cours d’introduction au langage Julia destiné aux étudiants de **Master 1 et Master 2** de la [Toulouse School of Economics (TSE)](https://www.tse-fr.eu/fr). Le [site du cours](https://ocourses.github.io/julia-tse) rassemble les supports et les exercices.
